@@ -1,0 +1,59 @@
+## Archivos de compilación y dependencias
+bin/
+obj/
+packages/
+*.user
+*.suo
+*.cache
+*.csproj.user
+*.vspscc
+*.vssscc
+
+## Archivos de configuración local
+.vs/
+*.dbmdl
+*.jfm
+*.pdb
+*.log
+*.tlog
+*.vscode/
+*.launch.json
+
+## Archivos de entorno
+.env
+*.local.json
+
+## Archivos generados por herramientas
+Generated_Code/
+TestResults/
+*.coverage
+*.coveragexml
+*.ncrunch*
+*.ndoc
+
+## Archivos de publicación
+publish/
+*.pubxml
+*.publishproj
+
+## Archivos de sistema operativo
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+## Archivos de dependencias de NuGet
+*.nupkg
+*.snupkg
+.nuget/
+
+## Archivos de configuración de Rider/JetBrains
+.idea/
+*.sln.iml
+
+## Archivos de configuración de Visual Studio
+*.sln.docstates
+*.sln.ide
+
+## Archivos de configuración de Docker
+docker-compose.override.yml
